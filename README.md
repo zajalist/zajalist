@@ -1,28 +1,19 @@
 # Badr Zejli
 
-Computer science at McGill · Montréal, Canada  
-[Portfolio](https://zajalist.com/) · [Get in touch](mailto:zejbadr@gmail.com)
+CS student at McGill (graduating 2027) and software designer at Project Logistics Engineering Solutions in Montreal.
 
-I build software for the web, desktop, and real-time 3D. My work ranges from Python services and computer vision pipelines to developer tools in Rust and C++. I’m open to software engineering opportunities and enjoy working across the stack, especially when I can take a project from an early prototype to something people can use.
+I work on two kinds of things: full-stack web apps (React and Next.js on the front, Python and Supabase on the back) and real-time graphics (Unreal plugins in C++, shaders, WebGPU). I reach for PyTorch or OpenCV when a project needs them. I've done 18+ hackathons and won 5, so a lot of these repos started as weekend prototypes that I kept working on.
 
-## Tech stack
+I'm looking for 2027 new grad roles in full-stack, graphics, games, or ML.
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, C++, Rust, Java, C, Lua |
-| Web and desktop | React, Next.js, FastAPI, Tauri, Electron |
-| Infrastructure and data | AWS, Supabase, GitHub Actions |
-| Machine learning and vision | PyTorch, OpenCV, scikit-learn, NumPy |
-| Graphics and interactive systems | Unreal Engine, Three.js, WebGL, WebGPU, GLSL, WebAssembly |
+### Projects
 
-## Selected projects
+- **[Hayba](https://github.com/zajalist/hayba)**: Unreal Engine plugin and MCP server. Works really well with concurrent subagents.
 
-| Project | What you can explore |
-| --- | --- |
-| [Hayba](https://github.com/zajalist/hayba) | An Unreal Engine plugin and MCP server that let agents inspect a project and propose changes for review. |
-| [shadereye](https://github.com/zajalist/shadereye) | A Rust tool that compiles shaders, renders them, and lets a coding agent inspect the output. |
-| [Shaddy](https://shaddy-eight.vercel.app/) | A visual shader playground. I built the editor and parser that keep the canvas and GLSL in sync. |
-| [Plumb](https://github.com/zajalist/plumb) | A Python tool that checks object placement in 3D scenes. Our team won second place at MPC Hacks. |
-| [OptiFrame](https://github.com/zajalist/optiframe) | A computer vision prototype that turns photographs of recycled lenses into a printable fit-test frame. |
+### Tools I use most
 
-My [portfolio](https://zajalist.com/) includes playable work, engineering breakdowns, and projects I’ve built with teams.
+- **Web:** TypeScript, FastAPI, Supabase, AWS
+- **Graphics:** C++, Rust, GLSL, Unreal Engine, WebGPU, Three.js
+- **ML:** Python, PyTorch, OpenCV
+
+I write at [zajalist.com](https://zajalist.com/). Email: zejbadr@gmail.com
